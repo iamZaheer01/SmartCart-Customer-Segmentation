@@ -1,5 +1,7 @@
 # SmartCart Customer Segmentation
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iamZaheer01/SmartCart-Customer-Segmentation/blob/main/SmartCart_Clustering.ipynb)
+
 Groups 2,240 e-commerce customers by how they buy, using unsupervised machine learning, so that marketing and retention can be tailored to each group.
 
 ## Results
@@ -54,12 +56,14 @@ Two clusters score slightly higher (0.412) but only split customers into high an
 
 ## How to run
 
+**In the browser:** click the **Open in Colab** button at the top, then choose **Runtime → Run all**. The dataset loads automatically. Colab uses its own library versions, so results may differ slightly.
+
+**On your computer** (tested with Python 3.13):
+
 ```bash
 pip install -r requirements.txt
 jupyter notebook SmartCart_Clustering.ipynb
 ```
-
-Or open the notebook in Google Colab, upload `smartcart_customers.csv`, then choose **Runtime → Run all**.
 
 ## Tools
 
